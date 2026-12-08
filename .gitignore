@@ -4,3 +4,9 @@ data/processed/*
 !data/processed/.gitkeep
 *.duckdb
 *.wal
+# R and Quarto clutter
+.Rhistory
+.RData
+.Rproj.user/
+.quarto/
+reports/*_files/
