@@ -10,7 +10,7 @@
 - **Milestones have spare days built in.** If you miss one, push what exists and keep going. The next milestone only moves if it has to.
 - **Stuck for 15 minutes?** Write down what you tried, move to the next box, and send Claude one message with all your questions at the end.
 
-Every session: VS Code → Connect to Host `homelab` → open `~/stats-sprint` → `git pull` → this file.
+Every session: VS Code → Connect to Host `homelab` → open `~/projects/stats-sprint` → `git pull` → this file.
 When you're done: tick the box, then `git add -A && git commit -m "1.3a" && git push`.
 
 ## Milestone 1 · Assignment 1 (bank marketing EDA) · target Wed Dec 23

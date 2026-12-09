@@ -4,7 +4,7 @@ Do this once, on the homelab, before lesson 1.4. Lesson 1.3 only needs DuckDB, w
 
 ## 1. Install R, the packages and Quarto
 
-In VS Code, connected to the homelab, in `~/stats-sprint`:
+In VS Code, connected to the homelab, in `~/projects/stats-sprint`:
 
 ```bash
 git pull

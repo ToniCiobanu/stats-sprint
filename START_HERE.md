@@ -5,7 +5,7 @@ Everything for the Stats Sprint lives in this repo, on the homelab. The Mac mini
 ## Every session, in order
 
 1. VS Code → bottom-left `><` button → **Connect to Host** → `homelab`.
-2. **File → Open Folder** → `~/stats-sprint`.
+2. **File → Open Folder** → `~/projects/stats-sprint`.
 3. Terminal (Ctrl+`): `git pull`
 4. Open `lessons/SCHEDULE.md` and find the next unticked box. Open its lesson file and press **Cmd+Shift+V** to read it formatted.
 5. Work for about an hour. Stop when the box is done, or when the hour is up.
@@ -17,7 +17,7 @@ You shouldn't need to ask Claude what to do next. The answer is the next unticke
 ## What's where
 
 ```
-~/stats-sprint/
+~/projects/stats-sprint/
   START_HERE.md        this file
   SETUP.md             one-time install (R, packages, Quarto, VS Code extensions)
   lessons/
