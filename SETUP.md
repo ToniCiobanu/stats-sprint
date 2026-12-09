@@ -43,7 +43,7 @@ library(tidyverse)
 read_delim(here::here("data/raw/bank-full.csv"), delim = ";") |> nrow()   # 45211
 ```
 
-If that prints 45211, you're done. Go to `lessons/README.md`.
+If that prints 45211, you're done. Go to `lessons/SCHEDULE.md` and do the next unticked box.
 
 ## If something fails
 
