@@ -7,12 +7,12 @@ Everything for the Stats Sprint lives in this repo, on the homelab. The Mac mini
 1. VS Code → bottom-left `><` button → **Connect to Host** → `homelab`.
 2. **File → Open Folder** → `~/stats-sprint`.
 3. Terminal (Ctrl+`): `git pull`
-4. Open `lessons/README.md`, find today's session, open its lesson file. Press **Cmd+Shift+V** to read it formatted.
-5. Work top to bottom. Stop when **Done when** is true.
-6. Tick the session in `lessons/README.md` (and any finished items in `assignments/`), then:
-   `git add -A && git commit -m "1.4 done" && git push`
+4. Open `lessons/SCHEDULE.md` and find the next unticked box. Open its lesson file and press **Cmd+Shift+V** to read it formatted.
+5. Work for about an hour. Stop when the box is done, or when the hour is up.
+6. Tick the box in `lessons/SCHEDULE.md` (and any finished items in `assignments/`), then:
+   `git add -A && git commit -m "1.4a" && git push`
 
-You shouldn't need to ask Claude what to do next. The answer is the next unticked row in `lessons/README.md`.
+You shouldn't need to ask Claude what to do next. The answer is the next unticked box in `lessons/SCHEDULE.md`. (Re-planned Dec 9: the dates in `lessons/README.md` and in the assignment titles are out of date.)
 
 ## What's where
 
@@ -21,7 +21,8 @@ You shouldn't need to ask Claude what to do next. The answer is the next unticke
   START_HERE.md        this file
   SETUP.md             one-time install (R, packages, Quarto, VS Code extensions)
   lessons/
-    README.md          schedule + tick boxes + the rules. Open this first, every time.
+    SCHEDULE.md        milestones + tick boxes, about 1 hour each. Open this first, every time.
+    README.md          the rules and the "when you're stuck" checklist (its dates are out of date)
     1.3-....md         one file per session: why, learn, worked example, your turn, checks, done when
     warmups.md         probability warm-ups for sessions 2.1 to 3.3
   assignments/
